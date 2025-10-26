@@ -2,7 +2,7 @@
 
 
 **Backend system for managing a Pilates studio**  
-Built with FastAPI, SQLAlchemy, and PostgreSQL – this project simulates a full SaaS backend for users, trainees, and studio owners.
+Built with FastAPI, SQLAlchemy, and PostgreSQL – this project simulates a full SaaS backend for trainers, trainees, and studio owners.
 
 ---
 
@@ -16,7 +16,7 @@ It simulates a real-world SaaS system used by Pilates studios to manage everythi
 ## 🧩 Features
 
 - 🗓️ Class scheduling by day, time, and level (beginner, intermediate, advanced)
-- 🧑‍🏫 User & trainee management
+- 🧑‍🏫 Trainer & trainee management
 - 🧍‍♀️ Medical limitations: pregnancy, back/knee/neck injuries, surgeries, etc.
 - 🧾 Subscription plans: 1-5 times/week, intro class, personal training
 - 💬 Notifications (reminders, level upgrades, payment updates)

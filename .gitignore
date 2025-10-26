@@ -1,26 +1,23 @@
 # Python
 __pycache__/
 *.py[cod]
+*.sqlite3
+*.db
 
 # Environments
-.venv/
 venv/
 .env
 .env.*
-*.env
 
-# Tooling & caches
-.pytest_cache/
-.mypy_cache/
-.coverage
-.cache/
-.routers/__pycache__/
-
-# Editors
+# VSCode settings
 .vscode/
-.idea/
 
-# Logs & OS junk
-*.log
+# Test database
+testdb.db
+
+# Log files
+*.logב
+
+# OS junk
 .DS_Store
 Thumbs.db
